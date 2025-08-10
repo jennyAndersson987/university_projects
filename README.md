@@ -1,2 +1,3 @@
-# university_projects
-Some of my projects and labs from my MS at Linköping University
+Hello! These are my labs and project that I have made during my time studying to become a MS in Computer Science and Software Engineering. Don't hesitate to contact me at jenny.imander@gmail.com to discuss software development or just to network!
+
+
